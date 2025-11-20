@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment06</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@3.9.4/dist/full.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!--- googlefont ---->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<!--- fontawesome --->
+<script src="https://kit.fontawesome.com/1e0e5c781d.js" crossorigin="anonymous"></script>
+
+<style>
+    body{
+        font-family: "Poppins", sans-serif;
+
+    }
+    .navbar{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      z-index:50;
+    }
+    
+</style>
+</head>
+<!--- first page -->
+<body >
+    <header>
+        <nav class=" navbar px-12 flex justify-between border-b-2 py-5 border-[#17171720] bg-gray-200  ">
+            <div class="logo flex items-center">
+                <h2 class="font-semibold text-xl">English</h2>
+                <img class="w-[30px] h-[30px]" src="assets/logo.png">
+                <h2 class="font-semibold text-xl">জানালা</h2>
+            </div>
+            <div class="flex gap-2">
+                <button id="faqButton" class="btn btn-outline btn-primary"><i class="fa-solid fa-question"></i>FAQ</button>
+                <button id="wordButton" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i>Learn</button>
+                <button class="btn btn-outline btn-primary"><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</button>
+
+            </div>
+        </nav>
+
+        <section>
+
+            <div class="flex justify-between items-center  mx-12 mt-14">
+            <div class=" ">
+                <h1 class="text-2xl font-bold my-3"><span class="text-blue-400  ">English</span> is Easy!!</h1>
+                <p class="text-sm">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা<br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে<br> যাবে অন্য একটি Level এ</p>
+                <form  class="mt-5">
+                <input  class="text-sm border-2  border-[#18181B50] py-2 px-2 rounded-md" type="text" placeholder="Enter your name">
+
+                <br><br>
+                <input class="  text-sm border-2 border-[#18181B50] py-2 px-2 rounded-md " type="password" placeholder="password">
+               
+                <br><br>
+                <button type="submit" class="bg-blue-800 text-white text-sm px-2 py-2 rounded-md">Get Started</button>
+            </form>
+            </div>
+            
+
+
+            <div>
+                <img class="w-[600px] h-[600px]" src="assets/hero-student.png">
+            </div>
+
+        </div>
+        </section>
+    </header>
+
+    <!---- second page ---->
+
+    <main >
+        
+            <h1 class="text-2xl font-bold text-center mt-24"><span class="text-blue-400">Let's </span> Learn Vocabularies</h1>
+
+            <section class="flex gap-3  justify-center mt-16 bg-white  mx-auto" id="category-container">
+            </section>
+            
+        <!--- Lesson select card ---->
+        
+        <div  class="card w-[1100px] bg-[#F8F8F8] items-center mx-auto mt-20">
+            <div class="card-body">
+              <p class="text-[9px] text-[#79716B] mx-10">আপনি এখনো কোন Lesson Select করেননি</p>
+              <h2 class="text-xl font-medium">একটি Lesson Select করুন।</h2>
+              
+            </div>
+          </div>
+
+          <!---- vocabularies ---->
+          <section>
+         <div id="vocabulary" class="w-[1200px] relative  bg-[#F8F8F8] mt-16 mx-auto rounded-lg ">
+            <div class="grid grid-cols-3 gap-4  px-2 py-5">
+
+                <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-14 ">Eager</h2>
+                      <p class="text-sm font-medium ">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold px-6 ">"আগ্রহী / ইগার"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_1.showModal()" class=" fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-20 ">Hesitate</h2>
+                      <p class="text-sm font-medium px-6 ">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold px-6 ">"দ্বিধা করা / হেজিটেট"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_2.showModal()" class="fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-24 ">Linger</h2>
+                      <p class="text-sm font-medium px-8">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold px-4 ">"থেমে থাকা/বিলম্ব করা/লিঙ্গার"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_3.showModal()" class="fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-14 ">Nurish</h2>
+                      <p class="text-sm font-medium ">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold ">"পুষ্টি যোগানো / নরিশ"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_4.showModal()" class="fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-14 ">Reluctant</h2>
+                      <p class="text-sm font-medium ">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold ">"অনিচ্ছুক / রিলাকট্যান্ট"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_5.showModal()" class="fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card w-96 h-56 bg-base-100 items-center  ">
+                    <div class="card-body">
+                      <h2 class="text-md font-bold px-14 ">Vague</h2>
+                      <p class="text-sm font-medium ">Meaning /Pronounciation</p>
+                      <p class="text-lg font-semibold px-6 ">"অস্পষ্ট / ভেইগ"</p>
+                      <div class="flex justify-between">
+                        <i onclick="modal_6.showModal()" class="fa-solid fa-circle-info  bg-blue-50 py-2 px-2 rounded-sm"></i>
+                        <i class="fa-solid fa-volume-high bg-blue-50 py-2 px-2 rounded-sm"></i>
+
+                      </div>
+                    </div>
+                  </div>
+            </div>
+          </section>
+
+          <!---- modal-->
+
+          <!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_1" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Eager: (ইগার)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">আগ্রহী</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">The kids were eager to open their gifts.</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Enthusiastic</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Excited</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Keen</p>
+    
+  </div>
+  <hr class="border-1 bg-slate-500 my-2 ">
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_2" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Hesitate: (দ্বিধা করা)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">"দ্বিধা করা / হেজিটেট"</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">She didn’t hesitate to help her friend in need.</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Doubt</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Waver</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Pause</p>
+    
+  </div>
+  <hr class="border-1 bg-slate-500 my-2 ">
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_3" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Linger: (থেমে থাকা)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">"থেমে থাকা / বিলম্ব করা / লিঙ্গার"</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">He chose to linger at the café after finishing his coffee.</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Tarry</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Delay</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Hang Around</p>
+    
+  </div>
+  <hr class="border-1 bg-slate-500 my-2 ">
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_4" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Nourish: (পুষ্টি যোগানো)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">পুষ্টি যোগানো / নরিশ"</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">She works hard to nourish her plants.</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Sustain </p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Foster</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Enrich</p>
+    
+  </div>
+  <hr class="border-1 bg-slate-500 my-2 ">
+
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_5" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Reluctant: (অনিচ্ছুক)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">"অনিচ্ছুক / রিলাকট্যান্ট"</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">He was reluctant to make a big decision..</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Unwilling </p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Hesitant</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Averse</p>
+    
+  </div>
+  <hr class="border-1 bg-slate-500 my-2 ">
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Open the modal using ID.showModal() method -->
+
+<dialog id="modal_6" class="modal modal-bottom sm:modal-middle ">
+  <div class="modal-box ">
+    <h3 class="font-bold text-xl">Vague: (অস্পষ্ট)</h3>
+    <h4 class="py-3 text-lg font-semibold">Meaning</h4>
+    <p class="py-2 text-sm">"অস্পষ্ট / ভেইগ"</p>
+    <h4 class="text-lg font-semibold">Example</h4>
+    <p class="text-sm py-2">His words were vague.</p>
+    <p class="text-sm py-2">সমার্থক শব্দ গুলো</p>
+    <div class="flex gap-2 py-3">
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Ambiguous</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Indistinct</p>
+    <p class="px-2 py-3 text-sm bg-blue-50 rounded-lg">Unclear</p>
+    
+  </div>
+<hr class="border-1 bg-slate-500 my-2 ">
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button onclick="modal_1,close()" class=" btn bg-blue-600 text-white">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<section>
+            <!--- FAQ-->
+        <div id="faq" class="mx-12 mt-24">
+          <h1 class="text-2xl font-bold text-center py-12"><span class="text-blue-400">Frequently </span>Asked Questions</h1>
+          
+
+          <div class="collapse collapse-plus bg-base-200 mb-5">
+              <input type="radio" name="my-accordion-3" checked="checked" /> 
+              <div class="collapse-title text-lg font-medium">
+                What is the difference between var,let, and const?
+              </div>
+              <div class="collapse-content"> 
+                <p>
+                  var → Old way, can be changed & redeclared, not safe. 
+                  <br>
+                  let → Can be changed, but not redeclared, safer.
+                  <br>
+                  const → Cannot be changed or redeclared, best for fixed values.  
+                </p>
+              </div>
+            </div>
+
+            <div class="collapse collapse-plus bg-base-200 mb-5">
+              <input type="radio" name="my-accordion-3" /> 
+              <div class="collapse-title text-lg font-medium">
+                What is the difference between map(), forEach(), and filter()?
+              </div>
+              <div class="collapse-content"> 
+                <p>map() → Returns a new array after applying a function to each item.
+                  <br>
+                  forEach() → Loops through items but does not return a new array. 
+                  <br>
+                  filter() → Returns a new array with only items that pass a condition.</p>
+              </div>
+            </div>
+
+            <div class="collapse collapse-plus bg-base-200 mb-5">
+              <input type="radio" name="my-accordion-3" /> 
+              <div class="collapse-title text-lg font-medium">
+                What are arrow functions, and how are they different from regular function?
+              </div>
+              <div class="collapse-content"> 
+                <p>Arrow functions are a shorter way to write functions in JavaScript using =>. They inherit this from their surrounding scope, making them useful in callbacks. Unlike regular functions, they can't be used as constructors and don't have a prototype. They are concise, especially for simple operations.</p>
+              </div>
+            </div>
+
+            <div class="collapse collapse-plus bg-base-200 mb-5">
+              <input type="radio" name="my-accordion-3" /> 
+              <div class="collapse-title text-lg font-medium">
+                How do Javascript promises work?
+              </div>
+              <div class="collapse-content"> 
+                <p>JavaScript promises are used to handle asynchronous operations. A promise represents a value that may be available now, in the future, or never. It has three states:
+                  <br>
+
+                  Pending → The initial state, waiting for the operation to complete.
+                  <br>
+                  Fulfilled → The operation was successful, and .then() is executed.
+                  <br>
+                  Rejected → The operation failed, and .catch() handles the error.</p>
+              </div>
+            </div>
+
+            <div class="collapse collapse-plus bg-base-200 mb-5">
+              <input type="radio" name="my-accordion-3" /> 
+              <div class="collapse-title text-lg font-medium">
+                How does closure work in Javascript?
+              </div>
+              <div class="collapse-content"> 
+                <p>A closure in JavaScript occurs when a function retains access to variables from its outer scope, even after the outer function has finished executing. This means the inner function "remembers" the variables and can use them later. Closures are useful for data privacy, as they allow variables to be encapsulated and prevent direct modification from outside code. They also help maintain state between function calls, making them ideal for scenarios like counters, event handlers, and asynchronous operations. Since closures keep variables in memory, they are a powerful tool for writing cleaner and more efficient JavaScript code.</p>
+              </div>
+            </div>
+          </section>
+  </main>
+
+  
+          
+          
+<!---- footer section ---->
+<footer class="footer px-9 py-12 border-t-2  border-[#17171720] justify-between mt-32">
+        <aside>
+            <div class="flex mb-2">
+            <h3 class="font-semibold text-xl">English</h3>
+          <img class="w-[25px] h-[25px]" src="assets/logo.png">
+          <p class="font-semibold text-xl">জানালা</p>
+        </div>
+          <p class="text-sm font-semibold">ইংরেজি শিখুন সহজে</p> 
+          <p class="text-sm">Providing ED-Tech Applications since 2025</p>
+        </aside> 
+        <nav>
+          <header class="footer-title ">Follow Us</header> 
+          <div class="grid grid-flow-col gap-4">
+            <a href="https://twitter.com" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="14" viewBox="0 0 24 24" class="fill-current"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg></a> 
+            <a href="https://youtube.com" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="14" viewBox="0 0 24 24" class="fill-current"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg></a> 
+            <a href="https://facebook.com" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="14" viewBox="0 0 24 24" class="fill-current"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z">
+            </path></svg>
+            </a>
+            <a href="https://github.com/Nusrat323" target="_blank"><i class="fa-brands fa-github "></i></a>
+            
+          </div>
+        </nav>
+      </footer>
+
+      <!---- js link -->
+    <script src="script/index.js"></script>
+</body>
+</html>
